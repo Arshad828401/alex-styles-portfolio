@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Styles responsive portfolio website created with HTML and CSS.">
+  <title>Alex Styles | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home">Alex Styles</a>
+
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu">
+      <label class="menu-icon" for="menu-toggle" aria-hidden="true">☰</label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#copilot">Copilot Summary</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero section">
+      <div class="hero-text">
+        <p class="eyebrow">Responsive Portfolio</p>
+        <h1>Hi, I am Alex Styles. I create clean, responsive, and polished web experiences.</h1>
+        <p>
+          This portfolio demonstrates HTML structure, enhanced CSS styling, responsive design,
+          hover effects, CSS-only modals, tooltips, and visual improvements for a professional UI.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Portfolio highlight">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=900&auto=format&fit=crop" alt="Modern creative workspace with laptop and design materials">
+        <div class="hero-card-content">
+          <span class="pill">Available for projects</span>
+          <h2>UI/UX and Front-End Design</h2>
+          <p>Focused on usability, accessibility, responsive layouts, and polished visual design.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Work</p>
+        <h2>Portfolio Projects</h2>
+        <p>Hover over each card and select a case study to view a CSS-only modal.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="Analytics dashboard interface on a laptop">
+          <div class="project-content">
+            <span class="tag">Dashboard</span>
+            <h3>InsightPro Analytics</h3>
+            <p>A responsive dashboard concept using cards, hierarchy, and clear visual structure.</p>
+            <a href="#modal-dashboard" class="text-link">View case study</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=900&auto=format&fit=crop" alt="User interface wireframes and sketches on a desk">
+          <div class="project-content">
+            <span class="tag">UI/UX</span>
+            <h3>FlowCart Checkout</h3>
+            <p>An e-commerce checkout concept focused on reducing confusion and improving flow.</p>
+            <a href="#modal-checkout" class="text-link">View case study</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=900&auto=format&fit=crop" alt="Person designing a responsive website on a laptop">
+          <div class="project-content">
+            <span class="tag">Responsive</span>
+            <h3>Studio Landing Page</h3>
+            <p>A modern landing page with responsive sections, strong CTAs, and polished UI details.</p>
+            <a href="#modal-studio" class="text-link">View case study</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section alt-section">
+      <div class="section-heading">
+        <p class="eyebrow">Services</p>
+        <h2>Design and Front-End Skills</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>Responsive Layouts <span class="tooltip" tabindex="0" aria-label="Responsive layouts adapt to desktop, tablet, and mobile screens.">?</span></h3>
+          <p>Flexible layouts using CSS Grid, Flexbox, and media queries for different screen sizes.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>Visual Enhancement <span class="tooltip" tabindex="0" aria-label="Visual enhancement includes color, typography, spacing, cards, shadows, and contrast.">?</span></h3>
+          <p>Professional styling with strong typography, spacing, shadows, gradients, and hierarchy.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">⌁</div>
+          <h3>Interactive UI/UX <span class="tooltip" tabindex="0" aria-label="Interactive UI includes hover effects, modals, tooltips, and focus states.">?</span></h3>
+          <p>CSS-only hover effects, accessible focus states, tooltips, and modal overlays.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Process</p>
+        <h2>How the website was improved</h2>
+      </div>
+
+      <ol class="timeline">
+        <li><span>01</span><div><h3>HTML Structure</h3><p>Created semantic sections, navigation, headings, images with alt text, and contact content.</p></div></li>
+        <li><span>02</span><div><h3>CSS Enhancement</h3><p>Added a color system, cards, shadows, spacing, typography, buttons, and polished sections.</p></div></li>
+        <li><span>03</span><div><h3>Responsive Design</h3><p>Used flexible layouts and media queries for desktop, tablet, and mobile screens.</p></div></li>
+        <li><span>04</span><div><h3>Interactive UI/UX</h3><p>Added hover effects, CSS-only modals, tooltips, and keyboard-visible focus states.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="copilot" class="section alt-section">
+      <div class="section-heading">
+        <p class="eyebrow">Required Summary</p>
+        <h2>How Microsoft Copilot assisted each step</h2>
+      </div>
+
+      <div class="summary-grid">
+        <article class="summary-card">
+          <h3>CSS foundation</h3>
+          <p>Copilot helped suggest reusable CSS variables, layout structure, spacing, and consistent visual styling.</p>
+        </article>
+        <article class="summary-card">
+          <h3>Responsive suggestions</h3>
+          <p>Copilot suggested flexible grids, media query breakpoints, and mobile-friendly layout improvements.</p>
+        </article>
+        <article class="summary-card">
+          <h3>Interactive UI/UX</h3>
+          <p>Copilot helped identify hover effects, tooltips, CSS-only modals, and visible focus states.</p>
+        </article>
+        <article class="summary-card">
+          <h3>Visual polish</h3>
+          <p>Copilot suggested improvements for typography, contrast, button styling, card design, and professional presentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let us create something useful and beautiful.</h2>
+          <p>This section provides a clear call to action and demonstrates polished form styling.</p>
+        </div>
+
+        <form class="contact-form" aria-label="Contact form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me about your project"></textarea>
+
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Alex Styles. Created with HTML and CSS.</p>
+  </footer>
+
+  <div id="modal-dashboard" class="modal" role="dialog" aria-labelledby="dashboard-title" aria-modal="true">
+    <a class="modal-backdrop" href="#work" aria-label="Close modal"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="#work" aria-label="Close modal">×</a>
+      <h2 id="dashboard-title">InsightPro Analytics</h2>
+      <p>This project demonstrates a dashboard layout with readable cards, spacing, responsive structure, and strong visual hierarchy.</p>
+      <a class="btn primary" href="#contact">Discuss similar work</a>
+    </div>
+  </div>
+
+  <div id="modal-checkout" class="modal" role="dialog" aria-labelledby="checkout-title" aria-modal="true">
+    <a class="modal-backdrop" href="#work" aria-label="Close modal"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="#work" aria-label="Close modal">×</a>
+      <h2 id="checkout-title">FlowCart Checkout</h2>
+      <p>This project improves checkout usability through clearer grouping, proximity, contrast, and simplified user actions.</p>
+      <a class="btn primary" href="#contact">Discuss similar work</a>
+    </div>
+  </div>
+
+  <div id="modal-studio" class="modal" role="dialog" aria-labelledby="studio-title" aria-modal="true">
+    <a class="modal-backdrop" href="#work" aria-label="Close modal"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="#work" aria-label="Close modal">×</a>
+      <h2 id="studio-title">Studio Landing Page</h2>
+      <p>This project focuses on responsive landing page design, visual polish, strong calls to action, and clean content sections.</p>
+      <a class="btn primary" href="#contact">Discuss similar work</a>
+    </div>
+  </div>
+</body>
+</html>
